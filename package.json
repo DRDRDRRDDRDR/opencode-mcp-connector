@@ -1,6 +1,7 @@
 {
   "name": "opencode-mcp-connector",
   "version": "0.2.0",
+  "main": "./src/index.ts",
   "description": "MCP marketplace and manager for OpenCode Desktop: browse a curated connector catalog, install, authenticate, toggle and remove MCP servers.",
   "type": "module",
   "license": "MIT",
